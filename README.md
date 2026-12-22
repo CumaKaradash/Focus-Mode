@@ -2,6 +2,8 @@
 
 A productivity tool that helps you focus on content by hiding distracting elements on web pages.
 
+<img src="docs/screenshot.png" alt="Focus Mode popup with its switch" width="340">
+
 ## Features
 
 - **One-Click Focus:** Turn the mode on or off from the popup.
@@ -18,3 +20,7 @@ When the extension is active, it visually suppresses or hides everything on the 
 1. Go to `chrome://extensions/`.
 2. Load the folder in developer mode.
 3. Click the icon in the toolbar to try the mode.
+
+## License
+
+[MIT](LICENSE)
